@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">crypto</string>
+    <string name="title">Котировки</string>
+    <string name="base_currency">Криптовалюта</string>
+    <string name="quote_currency">Фиатная валюта</string>
+    <string name="refresh">Обновить котировку</string>
+    <string name="interval">Интервал, сек.</string>
+    <string name="auto_refresh">Таймер</string>
+    <string name="interval_error">Введите интервал от 10 до 3600 секунд</string>
+    <string name="current_quote">1 %1$s = %2$s %3$s</string>
+    <string name="quote_placeholder">%1$s / %2$s</string>
+    <string name="loading">Загрузка…</string>
+    <string name="ready">CoinDesk · %1$s</string>
+    <string name="history_title">История котировок</string>
+    <string name="history_empty">Здесь появятся полученные котировки.</string>
+    <string name="history_row">%1$s · %2$s</string>
+    <string-array name="crypto_symbols">
+        <item>ETH</item><item>BTC</item><item>SOL</item><item>XRP</item><item>LTC</item>
+    </string-array>
+    <string-array name="fiat_symbols">
+        <item>USD</item><item>EUR</item><item>JPY</item><item>GBP</item>
+    </string-array>
+</resources>
